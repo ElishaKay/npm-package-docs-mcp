@@ -48,6 +48,10 @@ This MCP tool helps your IDE (like Cursor) get the most current documentation fo
 4. **Tarball Extraction**: If no GitHub repo, downloads and extracts the package tarball to find the README
 5. **Content Return**: Returns the documentation content to your IDE
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/meanands-npm-package-docs-mcp).
+
 ## Installation
 
 ### Prerequisites
